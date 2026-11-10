@@ -24,7 +24,7 @@ Develop countermeasures to lower operating speeds and collisions on arterial roa
 - Evaluated non-infrastructure speed-management countermeasures using before–after analyses of operating speeds and crashes, with Rest-in-Red operations and roadway lighting as case studies.
 - Developed the Speed and VRU Safety Prediction (SVRP) Tool to predict operating speeds, speeding rates, and expected VRU crash frequencies, and to compare countermeasures by estimated benefits, costs, and benefit–cost ratios.
 
-Related: [Speeding across Texas (*Accident Analysis & Prevention*, 2026)](https://doi.org/10.1016/j.aap.2026.108440)
+Related: [Speeding across Texas (*Accident Analysis & Prevention*, 2026)](https://doi.org/10.1016/j.aap.2026.108440) · [Roadway lighting and driver behavior (under review)](https://caee.webhost.utexas.edu/prof/kockelman/public_html/TRB27LightingSpeedCrashes.pdf)
 
 ---
 
@@ -45,7 +45,7 @@ Related: [Speeding across Texas (*Accident Analysis & Prevention*, 2026)](https:
 - Developed and evaluated smartphone-based computer-vision methods for speed estimation, vehicle make and model identification, and license-plate recognition.
 - Evaluated speed-estimation accuracy using roadside-camera and manually collected smartphone videos.
 
-Related: [Video-based vehicle surveillance in the wild (arXiv, 2025)](https://arxiv.org/abs/2508.01387)
+Related: [Smartphone-based method for automated speed enforcement (arXiv, 2026)](https://arxiv.org/abs/2609.30107) · [Video-based vehicle surveillance in the wild (arXiv, 2025)](https://arxiv.org/abs/2508.01387)
 
 ### Regional Network Modeling
 
@@ -62,14 +62,14 @@ Related: [Video-based vehicle surveillance in the wild (arXiv, 2025)](https://ar
 
 ### Equity Implications of Traffic Noise Exposure
 
-*University of California, Berkeley · 2021–2023*
+*University of California, Berkeley · Aug. 2022–Aug. 2023 · Supervisor: [Dr. Jane Macfarlane](https://its.berkeley.edu/node/689)*
 
 - Developed link-level traffic noise exposure models for San Jose, CA, using Mobiliti-simulated traffic flows and speeds across more than 74,000 roadway links.
 - Quantified traffic noise inequities across communities by separating passenger-vehicle and truck noise, and validated modeled levels against field measurements.
 
 ### Macroscopic Traffic Flow Modeling and Boundary Control
 
-*University of California, Berkeley · 2021–2023*
+*University of California, Berkeley · Jan. 2021–Dec. 2022 · Supervisor: [Dr. Maria Laura Delle Monache](https://ce.berkeley.edu/people/faculty/delle-monache)*
 
 - Implemented cell-transmission-based traffic flow models in MATLAB to simulate the spatial and temporal evolution of traffic density across large-scale networks.
 - Applied the model to the Oakland road network to evaluate network boundary control strategies under various traffic conditions.

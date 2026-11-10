@@ -25,7 +25,7 @@ University of California, Berkeley · Graduate level · Spring 2022
 ### Sai Nikhil Pillai · Summer 2026
 
 M.S. Student in Information Science, University of Texas at Austin  
-Mentored research on dashcam-based methods for vehicle speed detection and estimation.
+Mentored research on dashboard camera-based methods for vehicle speed detection and estimation.
 
 ### Gouri Sangal · Spring 2025
 

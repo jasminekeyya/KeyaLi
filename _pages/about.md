@@ -105,7 +105,7 @@ Li, K., & Kockelman, K. M. “Exposure-Based Vulnerable Road User Safety Across 
 
 Parsa, P., Li, K., Kockelman, K. M., & Choi, S. (2025). “Video-Based Vehicle Surveillance in the Wild: License Plate, Make, and Model Recognition with Self-Reflective Vision-Language Models.” [arXiv](https://arxiv.org/abs/2508.01387)
 
-Su, G., Li, K., Sengupta, R., & Kockelman, K. M. (2026). “Calibration-Free Vehicle Speed Estimation: A Monocular Keypoint-Template Approach.”
+Su, G., Li, K., Sengupta, R., & Kockelman, K. M. (2026). “Calibration-Free Vehicle Speed Estimation: A Monocular Keypoint-Template Approach.” *Under review, IEEE T-ITS.* [arXiv](https://arxiv.org/abs/2608.16785)
 
 [View all publications →](/publications/)
 
